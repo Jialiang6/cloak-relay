@@ -1,0 +1,35 @@
+# Build output
+/cloakrelay
+/cloakrelay.exe
+/cloakrelay-*.exe
+/dist/
+/build/
+
+# Runtime configuration. This file contains the real upstream credentials and
+# the admin token; it must never be committed or shared.
+/cloakrelay.yaml
+/cloakrelay.yml
+*.local.yaml
+/.cloakrelay-*.tmp
+
+# Logs, profiles and test artifacts
+*.log
+*.out
+*.test
+*.prof
+coverage.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local Go workspace files (the project builds standalone without them)
+go.work
+go.work.sum
+
+# vendor/ is intentionally tracked so the project builds offline.
